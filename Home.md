@@ -1,5 +1,18 @@
 Welcome to the mechanical-blender wiki!
 
+About
+Mechanical Blender pretends to be a software solution for mechanical desing, also suitable for architectural, affordable for small companies that cannot afford an existing pro application, or any company or person that wants to be free and own the software used for its business.
+
+
+Blender
+Blender is an opensource source software powerfull in creation of 3D content with a huge comunity of users and developers headed by Blender Foundation. Check blender.org for more reference.
+
+All information and much more can be finded in official site:
+
+http://www.mechanicalblender.org
+
+
+Features:
 
 This is the list of features that have been added to blender, we are working on, or we will wish to get in
 
